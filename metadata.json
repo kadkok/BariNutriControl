@@ -1,0 +1,7 @@
+{
+  "name": "BariNutri Control AI",
+  "description": "A comprehensive health tracker for bariatric patients featuring supplement tracking, lab analysis, and AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
